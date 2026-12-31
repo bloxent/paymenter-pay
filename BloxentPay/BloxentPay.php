@@ -22,10 +22,10 @@ use Paymenter\Extensions\Gateways\BloxentPay\Models\Payment;
 #[ExtensionMeta(
     name: 'Pay',
     description: 'Twenty-two payment providers in one extension, from Revolut and GoCardless to Razorpay, Mercado Pago and Midtrans. Every key is tried before the first customer sees it.',
-    version: '1.0.0',
+    version: '1.0.1',
     author: 'Bloxent by Zrzur',
     url: 'https://github.com/bloxent/paymenter-pay',
-    icon: 'ri-bank-card-line',
+    icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIzMCIgeT0iMTIiIHdpZHRoPSI2OCIgaGVpZ2h0PSI2MCIgcng9IjEyIiBmaWxsPSIjNTc1MTk5Ii8+PHJlY3QgeD0iMjAiIHk9IjI4IiB3aWR0aD0iODgiIGhlaWdodD0iNjIiIHJ4PSIxMyIgZmlsbD0iIzhFODdFMCIvPjxyZWN0IHg9IjgiIHk9IjQ2IiB3aWR0aD0iMTEyIiBoZWlnaHQ9IjcwIiByeD0iMTUiIGZpbGw9IiNGMkFCNjIiLz48cmVjdCB4PSI4IiB5PSI2MiIgd2lkdGg9IjExMiIgaGVpZ2h0PSIxNSIgZmlsbD0iI0I5NkYyQiIvPjxyZWN0IHg9IjIyIiB5PSI5MiIgd2lkdGg9IjM0IiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0iI0ZGRTNDMiIvPjxyZWN0IHg9Ijg2IiB5PSI5MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE0IiByeD0iNSIgZmlsbD0iI0ZGRTNDMiIvPjwvc3ZnPg==',
 )]
 class BloxentPay extends Gateway
 {
